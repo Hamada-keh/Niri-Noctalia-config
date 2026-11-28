@@ -8,3 +8,14 @@ bindings = [
     { key = "C", mods = "Control", action = "Copy" },
     { key = "V", mods = "Control", action = "Paste" },
 ]
+
+[window]
+decorations = "None"
+padding = { x= 20, y = 20 }
+
+[font]
+size = 15
+
+[font.normal]
+family = "Jetbrains mono"
+style = "medium"
